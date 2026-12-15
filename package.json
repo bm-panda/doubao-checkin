@@ -1,0 +1,11 @@
+{
+  "name": "doubao-checkin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "豆包每日自动签到（不忙盒子脚本）",
+  "engines": {
+    "node": ">=v22.13"
+  },
+  "dependencies": {}
+}

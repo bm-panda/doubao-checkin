@@ -1,0 +1,35 @@
+[bmscriptsbox]
+
+[bmscriptsbox.info]
+id = "241aff2c-2701-4006-9523-ce527ec49771"
+name = "豆包自动签到"
+desc = "豆包每日自动签到脚本工具 | 一键领取天天领额度每日体验额度，支持手动粘贴 Cookie、参数窗口与定时任务无人值守签到"
+version = "1.0.0"
+icon = "./imgs/doubao.png"
+
+[bmscriptsbox.runtime]
+language = "node.js"
+language_version = ">=v22.13"
+entry = "main.js"
+terminal = "always"
+
+[bmscriptsbox.schedule]
+enabled = true
+
+[bmscriptsbox.params_form]
+enabled = true
+
+[[bmscriptsbox.params]]
+name = "cookie"
+label = "豆包Cookie"
+type = "str"
+default = ""
+secret = true
+description = "不用填、保持默认即可、留空自动从本机豆包电脑版 / Chrome / Edge / Brave 读取；也可粘贴 doubao.com 的 Cookie（需含 sessionid）"
+
+[[bmscriptsbox.params]]
+name = "dry_run"
+label = "只查询不领取"
+type = "bool"
+default = false
+description = "开启后只查询今天的豆包签到状态，不调用领取接口"
